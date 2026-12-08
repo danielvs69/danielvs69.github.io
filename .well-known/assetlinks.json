@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.dapitch.app",
+      "sha256_cert_fingerprints":
+        ["16:3B:D0:8D:05:E9:D9:61:F2:E2:B5:F0:F7:0F:E5:8C:8E:34:C2:47:79:C8:04:5A:64:64:96:ED:2E:DC:61:74",
+"59:CC:5E:6E:DC:49:BF:9B:B3:D0:AC:AA:31:8A:47:87:65:F8:D6:4A:77:E7:C4:66:DE:A2:33:99:76:21:6D:3E"]      
+    }
+  }
+]
